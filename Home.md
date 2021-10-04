@@ -1,1 +1,1 @@
-Welcome to the chartist-js wiki!
+# SPORTCAMP365 Wiki
