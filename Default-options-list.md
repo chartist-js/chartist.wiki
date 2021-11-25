@@ -1,6 +1,7 @@
 From chartist.js, here is a list of all the default options
 
 `// Options for X-Axis`
+
     `axisX: {`
       `// The offset of the labels to the chart area`
       `offset: 30,`
